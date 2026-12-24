@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#030A18" />
+  <defs>
+    <linearGradient id="shieldStroke" x1="20" y1="18" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="crownFill" x1="42" y1="36" x2="86" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M64 16L102 32V61C102 85.5 85.6 105.6 64 113C42.4 105.6 26 85.5 26 61V32L64 16Z"
+    fill="#05142E"
+    stroke="url(#shieldStroke)"
+    stroke-width="4"
+  />
+  <path
+    d="M44 58L40 42L53 49L64 36L75 49L88 42L84 58H44Z"
+    fill="url(#crownFill)"
+  />
+  <rect x="44" y="61" width="40" height="4" rx="2" fill="#38BDF8" />
+  <text
+    x="64"
+    y="86"
+    text-anchor="middle"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-size="22"
+    font-weight="800"
+    letter-spacing="-0.5"
+    fill="#FFFFFF"
+  >
+    King<tspan fill="#0EA5E9">EX</tspan>
+  </text>
+</svg>

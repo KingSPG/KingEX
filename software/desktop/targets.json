@@ -1,0 +1,16 @@
+{
+  "app": "KingEX Desktop",
+  "version": "1.2.0",
+  "mode": "user-client-only",
+  "adminAccess": false,
+  "subscriptionPurchase": true,
+  "autoUpdateChannel": "stable",
+  "targets": [
+    { "id": "windows-x64", "platform": "win32", "arch": "x64", "artifact": "KingEX-Setup-1.2.0-x64.exe" },
+    { "id": "macos-arm64", "platform": "darwin", "arch": "arm64", "artifact": "KingEX-1.2.0-arm64.dmg" },
+    { "id": "macos-x64", "platform": "darwin", "arch": "x64", "artifact": "KingEX-1.2.0-x64.dmg" },
+    { "id": "linux-x64", "platform": "linux", "arch": "x64", "artifact": "KingEX-1.2.0-x86_64.AppImage" }
+  ],
+  "blockedRoutes": ["/admin", "/api/fast/admin/*"],
+  "allowedPrimaryRoutes": ["/dashboard", "/dashboard#subscriptions", "/function/tasks", "/system/settings"]
+}

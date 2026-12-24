@@ -1,0 +1,18 @@
+{
+  "appId": "com.kingex.mobile",
+  "appName": "KingEX",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "allowNavigation": [
+      "localhost",
+      "*.run.app"
+    ]
+  },
+  "android": {
+    "allowMixedContent": false
+  },
+  "ios": {
+    "contentInset": "automatic"
+  }
+}

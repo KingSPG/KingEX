@@ -1,0 +1,36 @@
+{
+  "name": "kingex-desktop",
+  "version": "1.2.0",
+  "description": "KingEX Desktop Client (User Workspace & Subscriptions Only — Admin Panel Excluded)",
+  "private": true,
+  "main": "dist/electron-main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "electron .",
+    "dist:win": "electron-builder --win nsis --x64",
+    "dist:mac": "electron-builder --mac dmg --arm64 --x64",
+    "dist:linux": "electron-builder --linux AppImage deb --x64"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.0",
+    "typescript": "^5.8.0"
+  },
+  "build": {
+    "appId": "com.kingex.desktop",
+    "productName": "KingEX",
+    "files": [
+      "dist/**/*",
+      "targets.json"
+    ],
+    "win": {
+      "target": ["nsis"]
+    },
+    "mac": {
+      "target": ["dmg"]
+    },
+    "linux": {
+      "target": ["AppImage", "deb"]
+    }
+  }
+}
