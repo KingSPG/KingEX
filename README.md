@@ -114,7 +114,7 @@ If your organization is interested in sponsoring KingEX or securing a commercial
 
 - **Official Commercial Sponsorship Email**: **[delowarhossenpathan@gmail.com](mailto:delowarhossenpathan@gmail.com)**
 - **Email Subject**: `[KingEX Commercial Sponsorship Inquiry] - <Your Organization Name>`
-- **GitHub Sponsors**: [Sponsor @delowarhossenspg on GitHub](https://github.com/sponsors/delowarhossenspg)
+- **GitHub Sponsors**: [Sponsor @delowarhossenspg on GitHub](https://github.com/sponsors/KingSPG)
 - **In-App Dashboard Subscription**: Navigate to `/dashboard#subscriptions` or `/admin` in your running instance to activate license keys directly.
 
 Upon sponsorship approval, your organization will receive:
